@@ -1,4 +1,4 @@
 aiogram==3.22.0
-fastapi
-uvicorn
-groq
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+groq==0.31.0
